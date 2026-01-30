@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Velora | All Products</title>
+
+  <!-- MODERN + ITALIAN FONTS -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
+
+  <!-- MAIN CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">VELORA</div>
+  <nav class="nav-links">
+    <a href="#hair">HAIR CARE</a>
+    <a href="#skin">SKIN CARE</a>
+    <a href="#body">BODY CARE</a>
+  </nav>
+  <div class="cart-icon" onclick="toggleCart()">
+    🛒 <span id="cart-count">0</span>
+  </div>
+</header>
+
+<!-- CART PANEL -->
+<div id="cart-panel">
+  <h3>Your Cart</h3>
+  <div id="cart-items"></div>
+  <h3 id="cart-total"></h3>
+  <button id="buy-btn" onclick="placeOrder()">Place Order</button>
+  <button id="close-cart" onclick="toggleCart()">Close</button>
+</div>
+
+<!-- HERO BANNER -->
+<section class="hero" style="background-image:url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1600&q=80');">
+  <div class="hero-content">
+    <p class="small">100% VEGAN & NATURAL</p>
+    <h1>Nature's Science For Your Beauty</h1>
+    <p class="sub">Discover natural & science-backed personal care products.</p>
+  </div>
+</section>
+
+<!-- HAIR CARE -->
+<section id="hair" class="product-section">
+  <h2 class="section-title">Hair Care</h2>
+  <div class="product-grid">
+
+    <div class="product-box">
+      <img src="image1.jpg" class="product-img">
+      <h3 class="product-title">Rosemary Oil</h3>
+      <p class="price">₹795</p>
+      <button class="add-btn" onclick="addToCart('Rosemary Oil Shots', 795)">Add to Cart</button>
+    </div>
+
+    <div class="product-box">
+      <img src="image2.jpg" class="product-img">
+      <h3 class="product-title">Onion & Bakuchiol Oil</h3>
+      <p class="price">₹795</p>
+      <button class="add-btn" onclick="addToCart('Onion & Bakuchiol Oil Shots', 795)">Add to Cart</button>
+    </div>
+
+    <div class="product-box">
+      <img src="image3.jpg" class="product-img">
+      <h3 class="product-title">Argan Oil</h3>
+      <p class="price">₹795</p>
+      <button class="add-btn" onclick="addToCart('Argan Oil Shots', 795)">Add to Cart</button>
+    </div>
+
+    <div class="product-box">
+      <img src="image4.jpg" class="product-img">
+      <h3 class="product-title">Tea Tree Oil</h3>
+      <p class="price">₹795</p>
+      <button class="add-btn" onclick="addToCart('Tea Tree Oil Shots', 795)">Add to Cart</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- SKIN CARE -->
+<section id="skin" class="product-section">
+  <h2 class="section-title">Skin Care</h2>
+  <div class="product-grid">
+
+    <div class="product-box">
+      <img src="image2.1.jpg" class="product-img">
+      <h3 class="product-title">Skin Brightening Face Wash</h3>
+      <p class="price">₹395</p>
+      <button class="add-btn" onclick="addToCart('Skin Brightening Face Wash', 395)">Add to Cart</button>
+    </div>
+
+    <div class="product-box">
+      <img src="image2.2.jpg" class="product-img">
+      <h3 class="product-title">Rose Powder Face Wash</h3>
+      <p class="price">₹250</p>
+      <button class="add-btn" onclick="addToCart('Rose Powder Face Wash', 250)">Add to Cart</button>
+    </div>
+
+    <div class="product-box">
+      <img src="image2.3.jpg" class="product-img">
+      <h3 class="product-title">Neem Powder Face Wash</h3>
+      <p class="price">₹250</p>
+      <button class="add-btn" onclick="addToCart('Neem Powder Face Wash', 250)">Add to Cart</button>
+    </div>
+
+    <div class="product-box">
+      <img src="image2.4.jpg" class="product-img">
+      <h3 class="product-title">Vitamin C Powder Face Wash</h3>
+      <p class="price">₹495</p>
+      <button class="add-btn" onclick="addToCart('Vitamin C Powder Face Wash', 495)">Add to Cart</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- BODY CARE -->
+<section id="body" class="product-section">
+  <h2 class="section-title">Body Care</h2>
+  <div class="product-grid">
+
+    <div class="product-box">
+      <img src="image3.1.jpg" class="product-img">
+      <h3 class="product-title">Coffee & Coconut Body Wash</h3>
+      <p class="price">₹395</p>
+      <button class="add-btn" onclick="addToCart('Coffee & Coconut Body Wash', 395)">Add to Cart</button>
+    </div>
+
+    <div class="product-box">
+      <img src="image3.2.jpg" class="product-img">
+      <h3 class="product-title">Salicylic Acid Body Wash</h3>
+      <p class="price">₹595</p>
+      <button class="add-btn" onclick="addToCart('Salicylic Acid Body Wash', 595)">Add to Cart</button>
+    </div>
+
+    <div class="product-box">
+      <img src="image3.3.jpg" class="product-img">
+      <h3 class="product-title">Rose & Coconut Body Wash</h3>
+      <p class="price">₹395</p>
+      <button class="add-btn" onclick="addToCart('Rose & Coconut Body Wash', 395)">Add to Cart</button>
+    </div>
+
+    <div class="product-box">
+      <img src="image3.4.jpg" class="product-img">
+      <h3 class="product-title">Lavender & Coconut Body Wash</h3>
+      <p class="price">₹395</p>
+      <button class="add-btn" onclick="addToCart('Lavender & Coconut Body Wash', 395)">Add to Cart</button>
+    </div>
+
+  </div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-brand">
+      <h2>VELORA</h2>
+      <p>Natural, effective, and safe personal care products. 100% Vegan & Cruelty-Free.</p>
+      <div class="footer-socials">
+        <a href="#">📷</a>
+        <a href="#">🐦</a>
+        <a href="#">▶️</a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>SHOP</h4>
+      <a href="#hair">Hair Care</a>
+      <a href="#skin">Skin Care</a>
+      <a href="#body">Body Care</a>
+      <a href="#">All Products</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>NEWSLETTER</h4>
+      <p>Subscribe to receive updates and exclusive deals.</p>
+      <input type="email" placeholder="Enter your email" class="newsletter-input">
+      <button class="newsletter-btn">SUBSCRIBE</button>
+    </div>
+
+  </div>
+</footer>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
